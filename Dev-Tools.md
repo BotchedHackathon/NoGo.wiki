@@ -1,3 +1,6 @@
+**JDK 8**  
+http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+
 **IDEs (pick one)**  
 Android Studio  
     mac needs to run this command in Terminal to set the JVM  
