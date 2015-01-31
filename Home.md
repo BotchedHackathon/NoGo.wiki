@@ -1,3 +1,6 @@
-Welcome to the NoGo wiki!
+#Welcome to the NoGo wiki!
 
-Ham time?
+Go app for android
+
+Learn Go:
+http://playgo.to/iwtg/en/
