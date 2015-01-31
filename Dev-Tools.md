@@ -2,7 +2,7 @@
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 **IDEs (pick one)**  
-Android Studio  
+Android Studio http://developer.android.com/sdk/installing/index.html?pkg=studio  
     mac needs to run this command in Terminal to set the JVM  
     "launchctl setenv STUDIO_JDK /Library/Java/JavaVirtualMachines/jdk1.8.0_31.jdk"  
 Eclipse  
