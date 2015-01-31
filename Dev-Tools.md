@@ -7,8 +7,8 @@ Android Studio
     "launchctl setenv STUDIO_JDK /Library/Java/JavaVirtualMachines/jdk1.8.0_31.jdk"  
 Eclipse  
 
-**Source Control**
-Githum  
+**Source Control**  
+Github  
 TortoiseGit  
 
 **Emulators (optional)**  
