@@ -8,18 +8,21 @@ Android Studio
 Eclipse  
 
 **Source Control**  
-Github  
-TortoiseGit  
+git
+
+**GUI Clients**  
+GitHub or sourcetree recommended http://git-scm.com/downloads/guis  
+TortoiseGit  https://code.google.com/p/tortoisegit/wiki/Download  
 
 **Emulators (optional)**  
 Genymotion (prereq is virtualbox)  
 
 **Diff tools**  
-WinMerge -  http://winmerge.org/  
+WinMerge - http://winmerge.org/  
 
 **Text editors**  
-Sublime text 3  
-Notepad++  
+Sublime text 3 http://www.sublimetext.com/3  
+Notepad++ http://notepad-plus-plus.org/   
 
 Builds  
 Gradle  
