@@ -24,5 +24,8 @@ WinMerge - http://winmerge.org/
 Sublime text 3 http://www.sublimetext.com/3  
 Notepad++ http://notepad-plus-plus.org/   
 
+**Skype**  
+http://www.skype.com/en/download-skype/skype-for-computer/
+
 Builds  
 Gradle  
